@@ -1,0 +1,354 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --navbar-height:5rem;
+}
+.myProfileInfo{
+    --mr-items:1.2rem;       
+    --color-firstIcons:#607D8B;
+    --mt-items:1.2rem;
+}
+
+/* TODO Stopped on fixing the bugs of the css and making them better by var and other proffienal*/
+.personalDetalties,
+.socialActivites {
+    height: auto;
+}
+
+.myProfileInfo  .personalDetalties i ,.myProfileInfo .socialActivites .socialActivites-button i{
+    margin-right: var(--mr-items);
+    
+}
+.myProfileInfo  .personalDetalties i{
+    color: var(--color-firstIcons);
+}
+
+
+.personalDetalties i {
+    color: #6c757d;
+}
+
+.personalDetalties div:nth-child(2),
+.personalDetalties div:nth-child(3),
+.socialActivites button:nth-child(2),
+.socialActivites button:nth-child(3) {
+    padding-top: 1rem;
+}
+
+.socialActivites button {
+    background-color: #7d9ead;
+    border: none;
+    color: white;
+    display: flex;
+    padding-left: 5%;
+}
+
+.socialActivites button:nth-child(1) {
+    padding-top: 3%;
+    /* width: 100px; */
+    /* height: 100px; */
+    /* background-color: #7d9ead; */
+}
+
+.socialActivites button {
+    padding: 3% 5%;
+
+}
+
+.socialActivites {
+    padding-left: 5%;
+}
+
+.socialActivites button:hover {
+    /* background: white; */
+    /* color: black; */
+}
+
+.socialActivites button:focus {
+    outline: none;
+}
+
+.socialActivites .content {
+    /* display:none; */
+}
+
+.socialActivites button.active {
+    background-color: #51636bff;
+}
+
+.socialActivites button:hover {
+    /* background-color: rgb(255, 255, 255); */
+    color: black;
+}
+
+.imgs img {
+    width: 45%;
+    padding: 2.5%;
+
+}
+
+.imgs {
+    width: 100%;
+}
+
+.photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.interests span:not(.interests span:nth-child(10), .interests span:nth-child(11), .interests span:nth-child(12), .interests span:nth-child(13), .interests span:nth-child(14)) {
+    color: white;
+}
+
+/* .interests{
+    display: flex;
+    flex-wrap: wrap;
+   
+}  */
+button:hover {
+    background-color: #CCCCCC !important;
+    color: black;
+}
+
+.interests span {
+    font-size: smaller;
+    padding: 1.5px 10px;
+}
+
+.popupNofcate {
+    background-color: #DFE5E8;
+}
+
+.xButton {
+    margin-left: auto;
+    margin-top: -43px;
+
+}
+
+button .container-fluid a:hover:not(.container-fluid a:nth-child(1)),
+.interests,
+.profileImageAndContainer,
+.socialMedia .container section {
+    background-color: white;
+}
+
+.statusAndPosting {
+    height: 80%;
+}
+
+.socialMedia .container section {
+    padding-left: 3%;
+    margin-bottom: 2%;
+    padding-right: 2%;
+}
+
+.socialMedia .container {
+    /* padding-left: 2%; */
+}
+
+.eventsAndRequestsAndAds .container-fluid section {
+    display: flex;
+
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 10%;
+
+}
+
+.eventsAndRequestsAndAds .container-fluid section * {
+    margin-bottom: 8%;
+
+}
+
+.container section,
+.container-fluid section {
+    background-color: white;
+    /* width: 100%; */
+}
+
+.eventsAndRequestsAndAds .container-fluid {
+    /* padding-left: 0; */
+}
+
+/* .socialMedia .container secto{
+    margin-bottom: 5%;
+}  */
+/* .text{
+    color: rgba(0,0,0,0.5);
+} */
+/* *{
+    outline: 3px solid red;
+} */
+/* .w-96{
+    width: 100%;
+} */
+.posting {
+    /* background-color: #7d9ead; */
+}
+
+.fs-7 i {
+    font-size: small;
+}
+
+.w-h-35 {
+    width: 35%;
+    height: 35%;
+}
+
+.thinLine {
+    height: 0px !important;
+    border: 0.1px solid gray;
+    opacity: 0.1;
+}
+
+.w-40 {
+    width: 48%;
+
+}
+
+button {
+    background-color: #455A64;
+    color: white;
+    border: none;
+    /* margin-top: 50%; */
+}
+
+.w-85 {
+    width: 85%;
+
+}
+
+.infoButton {
+    background-color: #DFE5E8;
+    color: black;
+}
+
+.-mb-1 {
+    margin-bottom: -1% !important;
+}
+
+.falseAndTrueBtns button:nth-child(1) {
+    background-color: #94CF96;
+}
+
+.falseAndTrueBtns button:nth-child(2) {
+    background-color: rgb(248, 142, 134);
+}
+
+.falseAndTrueBtns button {
+    font-size: smaller;
+    /* font-weight: bolder; */
+}
+
+.falseAndTrueBtns button i {
+    stroke-width: 500px;
+}
+
+.px-4-5 {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.last2Sections {
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.last2Sections i {
+    margin: 0px !important;
+    /* font-size: ; */
+}
+
+.nav-container>*:not(button){
+    /* background-color: red; */
+    color: white;
+    align-content: center;
+    padding: 0.6rem 1.4rem;
+
+}
+
+.nav-container>*:hover {
+    color: black !important;
+}
+
+.nav-container * {
+    /* font-size: 1.1rem; */
+    /* font-weight: 900; */
+}
+
+/* .nav-container .accountImage{
+align-items: end;
+} */
+.nav-container {
+    background-color: #4D636F;
+}
+
+.nav-container .homeLink {
+    background-color: #3A4B53;
+}
+
+/* .nav-container a:hover , .nav-container section:hover{
+    background-color: blue;
+} */
+.oneAndHalfRem {
+    width: 1.5rem !important;
+    height: 1.5rem !important;
+
+}
+
+.white-hover:hover {
+    background-color: white !important;
+}
+
+.buttons-hover:hover {
+    background-color: #6c757d !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.noficates{
+    font-size: 0.8rem;
+    transform: translate(0%, -40%);
+    
+    background-color: #4CAF50;
+
+}
+.noifications{
+    background-color: inherit;
+}
+.ml-10{
+  margin-left: -10% !important;
+}
+
+/* @media (hover: hover) {
+  .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+} */
+.droppingLink{
+    padding: 0.6rem 1.4rem !important;
+}
+.dropdown-menu{
+    top: 100% !important;
+    transform: none !important;
+} 
+.dropdown:hover .dropdown-menu{
+    display: block !important;
+ 
+}
+.dropdown-menu a:hover{
+background-color: #CCCCCC !important;
+}
+
+body{
+    padding-top: var(--navbar-height);
+}
